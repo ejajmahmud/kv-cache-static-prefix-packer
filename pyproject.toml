@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kv-cache-static-prefix-packer"
+version = "0.1.0"
+description = "Packs prompt blocks for maximum prefix KV-cache hit rates and flags timestamp/UUID cache-busters"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+kv-cache-static-prefix-packer = "kv_cache_static_prefix_packer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kv_cache_static_prefix_packer*"]
